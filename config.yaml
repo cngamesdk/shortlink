@@ -1,0 +1,36 @@
+server:
+  host: ":8090"
+
+shortlink:
+  domain: "https://s.example.com"
+  code-length: 6
+  default-expire-days: 0
+
+snowflake:
+  machine-id: 1
+
+mysql:
+  path: "your-path"
+  port: "3306"
+  db-name: "shortlink"
+  username: "your-username"
+  password: "your-password"
+  config: "charset=utf8mb4&parseTime=True&loc=Local"
+  max-idle-conns: 10
+  max-open-conns: 100
+
+redis:
+  addr: "127.0.0.1:6379"
+  password: ""
+  db: 0
+  prefix: "sl"
+
+log:
+  filename: "./logs/shortlink.log"
+  max-size: 100
+  max-backups: 7
+  max-age: 7
+  compress: true
+
+common:
+  ctx_request_id_key: "request_id"
